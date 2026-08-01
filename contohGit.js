@@ -1,1 +1,1 @@
-const berhasil = "12345;
+const berhasil = "12345";
